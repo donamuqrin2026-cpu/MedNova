@@ -1,9 +1,12 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>MedNova</title>
-</head>
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HOSPI AI | Smart Hospital</title><link rel="stylesheet" href="/styles.css"></head>
 <body>
-<h1>MedNova Hospital</h1>
-</body>
-</html>
+<header><div class="brand"><b class="mark">✚</b><div><strong>SMART HOSPITAL</strong><small>AI Healthcare Assistant</small></div></div><div><span id="mode" class="pill">Demo</span> <button id="lang">English</button></div></header>
+<main>
+<section class="hero"><small>YOUR DIGITAL HEALTHCARE COMPANION</small><h1 id="title">مرحبًا بك في HOSPI AI</h1><p id="subtitle">مساعدك الذكي لفهم خدمات المستشفى واستخدام المنصة.</p><div class="notice" id="notice">نسخة تجريبية للهاكاثون، لا تقدم تشخيصًا أو وصفات طبية وليست مرتبطة بسجلات المستشفى الفعلية.</div></section>
+<section class="panel"><div class="panelhead"><b class="mark">✚</b><div><strong>HOSPI AI</strong><small>● <span id="online">مساعد المستشفى التجريبي</span></small></div><button id="clear">محادثة جديدة</button></div>
+<div id="messages" class="messages"><div class="assistant bubble" id="welcome">أهلًا بك! أستطيع مساعدتك في فهم خدمات المنصة وتذكير الأدوية وطلبات إعادة الصرف. كيف أقدر أساعدك؟</div></div>
+<div class="chips"><button data-q="كيف أستخدم تذكير الأدوية؟">تذكير الأدوية</button><button data-q="كيف أرسل طلب إعادة صرف؟">إعادة صرف الدواء</button><button data-q="كيف أحجز موعدًا؟">حجز موعد</button><button data-q="ما الخدمات المتاحة؟">خدمات المستشفى</button></div>
+<form id="chat"><textarea id="msg" rows="1" placeholder="اكتب سؤالك هنا..."></textarea><button class="primary">إرسال ➤</button></form><small class="foot" id="foot">لا تشارك كلمات المرور أو أرقام الهوية أو معلومات طبية حساسة.</small></section>
+<section class="panel safety"><div><small>MEDICATION SAFETY DEMO</small><h2 id="checktitle">فحص أولي لبيانات الأدوية</h2><p id="checkdesc">فحص تطابق نصي مباشر مع الحساسية وتكرار الاسم فقط. لا يفحص التداخلات الدوائية السريرية.</p></div><form id="checker"><label id="mlabel">أسماء الأدوية (افصل بينها بفاصلة)</label><input id="meds" placeholder="Medicine A, Medicine B"><label id="alabel">الحساسية المسجلة (افصل بينها بفاصلة)</label><input id="allergies" placeholder="Medicine A"><button class="primary" id="checkbutton">تشغيل الفحص التجريبي</button></form><pre id="result" hidden></pre><p class="notice warn" id="warning">عدم ظهور نتيجة لا يعني أن الدواء آمن. راجع الطبيب أو الصيدلي.</p></section>
+</main><footer>SMART HOSPITAL · HOSPI AI · HACKATHON PROTOTYPE</footer><script src="/app.js"></script></body></html>
